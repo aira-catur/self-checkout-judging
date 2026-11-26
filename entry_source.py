@@ -25,6 +25,10 @@ CANDIDATES = [
     # Revision 3
     ("Unexpected item in the bagging area: your self-respect — twelve yoghurts, one banana as an alibi, and a meal deal for one. Please wait for assistance.", 10, 9, 9, 9),
     ("Please wait for assistance. I have logged the banana as an alibi, not a food group, and the twelve yoghurts have been entered as evidence.", 9, 9, 8, 8),
+    # Revision 4 (coordinator additions): new baskets, same petty machine.
+    ("Item removed: the last shred of plausible deniability — three ready meals 'for the family,' one fork, and a candle for a cake nobody is bringing.", 10, 10, 9, 9),
+    ("Please wait for assistance: the wine needs ID, and frankly so does the decision to pair it with fish fingers and a birthday card signed to yourself.", 9, 9, 9, 8),
+    ("Unexpected item in the bagging area: a single rose. Scanned after the ready meal for one. I have alerted no one. We both needed a moment.", 9, 10, 8, 8),
 ]
 
 
